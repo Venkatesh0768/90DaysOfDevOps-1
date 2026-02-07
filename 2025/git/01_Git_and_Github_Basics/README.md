@@ -27,7 +27,7 @@ To make this challenge more difficult, additional steps have been added. You wil
      ```bash
      cd 2025/git/01_Git_and_Github_Basics
      ```
-
+  completed
 ---
 
 ### Task 2: Initialize a Local Repository and Create a File
